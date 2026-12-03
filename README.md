@@ -1,2 +1,1 @@
-# makefun-microwave-excuse
-make.fun entry for The Microwave's Best Excuse
+This is a make.fun entry, main.py will be added by Muse.
